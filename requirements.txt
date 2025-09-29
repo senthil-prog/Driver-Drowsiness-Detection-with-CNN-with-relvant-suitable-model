@@ -1,0 +1,16 @@
+# Core Deep Learning
+tensorflow>=2.16.0
+
+# Image preprocessing & augmentation
+Pillow
+
+# Plotting and visualization
+matplotlib
+seaborn
+
+# Machine Learning utilities
+scikit-learn
+numpy
+
+# Optional: for progress bars (used by Keras)
+tqdm
